@@ -14,7 +14,6 @@ object RussianStrings {
         "Signed in. Allow ChatGPT plan use in Settings." to "Вход выполнен. Разрешите использование тарифа ChatGPT в настройках.",
         "Couldn't change the memory" to "Не удалось изменить память",
         " connected" to " подключено",
-        "Make a routine: $text" to "Создай сценарий: $text",
         "You can do that when the current task finishes" to "Это можно сделать после завершения текущей задачи",
         "You can do that when the current task finishes" to "Это можно сделать после завершения текущей задачи",
         "New chat" to "Новый чат",
